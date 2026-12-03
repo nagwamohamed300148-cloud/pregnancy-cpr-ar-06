@@ -1,0 +1,6 @@
+ULTIMATE RESEARCH RELEASE — incremental ELITE upgrade
+New: separate 17-item mastery lab, independent assessment without per-item feedback, adaptive review of missed items, response times and CSV export. Existing six AR scenes and labs retained. Rule-based, session-only memory; no external AI.
+Student: scan marker, open mastery lab, enter pseudonymous code, choose mode, export CSV if requested.
+Researcher: upload contents to repository root; use skill06.html. Existing marker and target retained. Verify camera and all interactions on devices before use. Do not treat training metrics as validated outcomes.
+Limitations: no new realistic anatomy or manual device simulator; no video included due to unverified rights. Clinical checklist and current guidelines require expert verification. Asset licenses not independently verified. Marker shows misleading pads over clothing; print sheet carries correction. Do not distribute publicly until licenses and clinical review are complete.
+Target URL: https://nagwamohamed300148-cloud.github.io/pregnancy-cpr-ar-06/skill06.html
